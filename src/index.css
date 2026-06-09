@@ -1,0 +1,21 @@
+body {
+  background-color: hsl(218, 28%, 13%);
+  color: white;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media screen AND (width < 600px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen AND (width < 450px) {
+  .grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

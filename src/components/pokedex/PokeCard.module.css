@@ -1,0 +1,19 @@
+.card {
+  border: 5px solid black;
+  border-radius: 20px;
+  padding: 30px;
+  margin: 30px;
+}
+
+.image {
+  width: 100%;
+}
+
+.types {
+  display: flex;
+  justify-content: space-around;
+}
+
+.types div {
+  max-width: 40px;
+}
